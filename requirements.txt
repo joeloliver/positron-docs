@@ -7,7 +7,7 @@ pymupdf==1.26.4
 pypdf==6.0.0
 beautifulsoup4==4.13.5
 trafilatura==2.0.0
-python-multipart==0.0.20
+python-multipart==0.0.31
 openai==1.102.0
 python-dotenv==1.1.1
 pydantic-settings==2.10.1
